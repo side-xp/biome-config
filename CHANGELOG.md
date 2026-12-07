@@ -1,3 +1,16 @@
+# [1.4.0](https://github.com/side-xp/biome-config/compare/v1.3.0...v1.4.0) (2026-12-07)
+
+
+### Bug Fixes
+
+* changed Markdown rules ([befa406](https://github.com/side-xp/biome-config/commit/befa406a701deaf039bbfa7571d9248a668394c4))
+* ignore CHANGELOG file ([64c6a5f](https://github.com/side-xp/biome-config/commit/64c6a5f3f85371267529fbd77c309eee141916bd))
+
+
+### Features
+
+* migrate to Biome 2.6.10 ([1c0e131](https://github.com/side-xp/biome-config/commit/1c0e1313945b3b6c02baa7e2a43406e2e3ad704a))
+
 # [1.3.0](https://github.com/side-xp/biome-config/compare/v1.2.1...v1.3.0) (2026-10-29)
 
 

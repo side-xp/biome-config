@@ -1,6 +1,6 @@
 {
   "name": "@side-xp/biome-config",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Shared Biome configuration for projects at Sideways Experiments",
   "engines": {
     "node": ">=20"
