@@ -29,13 +29,14 @@
   },
   "scripts": {
     "prepare": "husky",
-    "validate": "node scripts/validate-configs.js"
+    "validate": "node scripts/validate-configs.js",
+    "diff-schemas": "node scripts/diff-schemas.js"
   },
   "publishConfig": {
     "access": "public"
   },
   "peerDependencies": {
-    "@biomejs/biome": "^2.6.3"
+    "@biomejs/biome": "^2.6.10"
   },
   "devDependencies": {
     "@commitlint/cli": "^20.5.0",
