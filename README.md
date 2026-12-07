@@ -6,7 +6,7 @@ A few [Biome](https://biomejs.dev) config files shared across Sideways Experimen
 
 In your Node project, you must use [Biome](https://biomejs.dev) as your linting & formatting tool in order to use these configurations. Plus, you must install this package as dev dependency:
 
-```
+```sh
 npm i -D @biomejs/biome @side-xp/biome-config
 ```
 
@@ -31,10 +31,7 @@ For Node library projects (that output a reusable package, not an app) you shoul
 
 ```json
 {
-  "extends": [
-    "@side-xp/biome-config",
-    "@side-xp/biome-config/biome.lib.json"
-  ]
+  "extends": ["@side-xp/biome-config", "@side-xp/biome-config/biome.lib.json"]
 }
 ```
 
@@ -46,10 +43,7 @@ For Node app projects you should also extend the `biome.app.json` variant of our
 
 ```json
 {
-  "extends": [
-    "@side-xp/biome-config",
-    "@side-xp/biome-config/biome.app.json"
-  ]
+  "extends": ["@side-xp/biome-config", "@side-xp/biome-config/biome.app.json"]
 }
 ```
 
@@ -57,7 +51,7 @@ It adds support for Tailwind directives like `@theme`.
 
 ## Developer setup
 
-```
+```sh
 git clone https://github.com/side-xp/biome-config
 cd biome-config
 npm install

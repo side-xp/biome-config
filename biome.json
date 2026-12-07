@@ -36,7 +36,22 @@
         "noReturnAssign": "error",
         "noLoopFunc": "error",
         "useArraySortCompare": "error"
+      },
+      "nursery": {
+        "useConsistentHeadingLevel": "error",
+        "useSingleTopLevelHeading": "error",
+        "useTopLevelHeading": "error",
+        "useConsistentUnicodeBom": "error",
+        "useFencedCodeLanguage": "warn"
       }
+    }
+  },
+  "markdown": {
+    "parser": {
+      "frontmatter": true
+    },
+    "formatter": {
+      "proseWrap": "preserve"
     }
   },
   "javascript": {
@@ -57,6 +72,16 @@
     }
   },
   "overrides": [
+    {
+      "includes": ["**/*.md"],
+      "linter": {
+        "rules": {
+          "suspicious": {
+            "noEmptySource": "error"
+          }
+        }
+      }
+    },
     {
       "includes": ["**/CHANGELOG.md"],
       "linter": {
