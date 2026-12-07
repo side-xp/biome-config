@@ -29,7 +29,8 @@
   },
   "scripts": {
     "prepare": "husky",
-    "validate": "node scripts/validate-configs.js"
+    "validate": "node scripts/validate-configs.js",
+    "diff-schemas": "node scripts/diff-schemas.js"
   },
   "publishConfig": {
     "access": "public"
